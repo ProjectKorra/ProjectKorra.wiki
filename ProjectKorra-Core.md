@@ -7,6 +7,7 @@
 * Fire
 * Earth
 * Chi
+
 Every element also has its own sub-elements, which are explained further on each elements individual wiki page. Sub Elements are specialized skills that were exhibited in the show (i.e Bloodbending, Metalbending, etc) and they also have their own abilities. 
 ### Commands
    (COMING SOON)
