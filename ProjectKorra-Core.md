@@ -1,2 +1,16 @@
 ### What is ProjectKorra Core?
-   ProjectKorra Core is the main plugin that all ProjectKorra side-plugins and abilities require to function. 
+   ProjectKorra Core is the main plugin that all ProjectKorra side-plugins and abilities require to function.
+### Elements/Skills
+   ProjectKorra Core has 5 main elements/skills, which all have their own individual moves and passive abilities.
+* Air
+* Water
+* Fire
+* Earth
+* Chi
+Every element also has its own sub-elements, which are explained further on each elements individual wiki page. Sub Elements are specialized skills that were exhibited in the show (i.e Bloodbending, Metalbending, etc) and they also have their own abilities. 
+### Commands
+   (COMING SOON)
+### Configuration
+   (COMING SOON)
+### Permissions
+   (COMING SOON)
