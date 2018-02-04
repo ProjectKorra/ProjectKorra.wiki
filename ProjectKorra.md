@@ -3,7 +3,7 @@
 ### What is ProjectKorra?
    ProjectKorra is a open source Spigot plugin, established by MistPhizzle in June 2014, based upon Orion's original _Minecraft: The Last Airbender_ plugin for Bukkit. ProjectKorra's purpose is to bring the _Avatar: The Last Airbender_ and _Avatar: The Legend of Korra_ universes into Minecraft, allowing players to choose between the skills shown in the show: Fire, Air, Water, Earth, and Chi.
 
-### [Features](https://github.com/ProjectKorra/ProjectKorra/wiki/ProjectKorra_Core)
+### [Features](https://github.com/ProjectKorra/ProjectKorra/wiki/ProjectKorra-Core)
    ProjectKorra Core is a plugin based off of the bending universe, thus so there must be bending! Players can choose from 5 skills: Fire, Air, Water, Earth, and Chi. Each element has its own respective play style, so its up to the player to find the one that suits them the most. 
 
 * Air is the element of freedom. Airbenders are quick, agile, and passive in nature, preferring to bob and weave through flurries of attacks, and defending if they have no other option.
