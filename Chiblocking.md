@@ -1,6 +1,8 @@
 ### Description
 Chi is the opposite of bending. Chiblockers use their extreme mobility and agility to get close to benders, disable their abilities, and quickly deal off the finishing blows with remarkable efficiency. Chi blocking can range from the disabling of the opponents bending, to temporary paralysis.
 
+In order to become a chiblocker, do `/bending choose Chi`.
+
 ### Abilities
 * AcrobatStance
 * HighJump
