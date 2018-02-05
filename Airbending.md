@@ -22,8 +22,8 @@ In order to become an airbender, do `/bending choose Air`.
 * Twister
 
 ### SubElements
-* Flight
-* Spiritual Projection
+* [Flight](https://github.com/ProjectKorra/ProjectKorra/wiki/Flight)
+* [SpiritualProjection](https://github.com/ProjectKorra/ProjectKorra/wiki/SpiritualProjection)
 
 ### Passives
 * AirAgility
