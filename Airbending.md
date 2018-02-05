@@ -1,5 +1,5 @@
 ### Description
-   In ProjectKorra Core, Air has 10 abilities, 3 combos, 2 sub-elements, and 3 passives. Airbenders primarily have defensive and mobility abilities, in order to reflect their nature in the show. Airbenders also do not take fall damage, run and jump faster and higher, and lose hunger at a slower rate. Airbending is the element opposite of Earthbending.
+   Air is the element of freedom. Airbenders can quickly travel vast expanses of terrain, scale mountains, and fall back to the ground without so much as blinking, however they are hindered by their lack of raw damage output, requiring them to think of creative ways to defeat foes. Airbending has no specific medium, however it does have two subskills in the form of Flight and SpiritualProjection. An Airbender's arsenal is mostly comprised of mobility and defensive abilities.
 
 ### Abilities
 * AirBlast
