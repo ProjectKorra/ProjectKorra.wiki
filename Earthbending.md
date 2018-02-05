@@ -18,7 +18,7 @@ In order to become an earthbender, do `/bending choose Earth`.
 * Tremorsense
 
 ### Combos
-* There are currently 0 combos for Earthbending
+* EarthPillars
 
 ### Passives
 * DensityShift
