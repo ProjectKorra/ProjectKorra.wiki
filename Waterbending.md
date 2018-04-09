@@ -1,7 +1,7 @@
 ### Description
-Water is the element of change. Waterbenders, similarly to Earthbenders, are most effective in areas with lots of bendable material. Waterbender's are extremely mobile in the water, allowing them to stay away from enemies, and those who swim with a waterbender are met with a very quick demise. Waterbenders can manipulate water in all forms, from any source, whether it be snow, ice, vegetation, or even blood.
+Water is the element of change. Waterbenders, similarly to Earthbenders, are most effective in areas with lots of bendable material. Waterbender's are extremely mobile in the water, allowing them to stay away from enemies, and those who swim with a Waterbender are met with a very quick demise. Waterbenders can manipulate water in all forms, from any source, whether it be snow, ice, vegetation, or even blood.
 
-In order to become a waterbender, do `/bending choose Water`.
+In order to become a Waterbender, do `/bending choose Water`.
 
 ### Abilities
 
