@@ -1,0 +1,118 @@
+This page contains all of the commands and permissions in ProjectKorra (Core). It was last updated for v1.8.6
+
+== Overview ==
+The default command that everything is prefaced by is /bending. Aliases are other words that you can use to convey the same command. Aliases for ''/bending ''are: ''/b, /bend, /tla, /mtla, /korra, /pk, /minecrafttla''. This means that ''/b'' would do the exact same thing as ''/bending''. Each command also has an alias, so ''/b h ''does the exact same thing as ''/bending help'' or ''/bending h''.
+
+Items enclosed like <this> are items that are required in the command - you must specify something. On the other hand, items enclosed like [this] are ''optional'' - the command will still execute without them, but it can be specified to change the context of the command. ''"/"'' in a command represents ''or''.
+
+Although Chiblocking isn't considered an "element", for ease of use and sake of continuity it is treated as such in the command interface.
+
+== Players ==
+This section is devoted to commands that all players have access to by default. If you cannot use any command listed here, it is because your server administrator has disabled it.
+{| class="article-table ve-ce-branchNode ve-ce-tableNode"
+! colspan="1" rowspan="1" |
+Command
+! colspan="1" rowspan="1" |
+Description
+! colspan="1" rowspan="1" |
+Usage
+! colspan="1" rowspan="1" |
+Permission Node
+|-
+| colspan="1" rowspan="1" |/bending help
+| colspan="1" rowspan="1" |Shows help on a given command.
+| colspan="1" rowspan="1" |/bending help [Command]
+| colspan="1" rowspan="1" |
+|-
+| colspan="1" rowspan="1" |/bending bind
+| colspan="1" rowspan="1" |Binds an ability so a player can use it. If a slot is not specified, it will bind to whichever item slot the player is currently on.
+| colspan="1" rowspan="1" |/bending bind <Ability> [Slot #]
+| colspan="1" rowspan="1" |
+|-
+| colspan="1" rowspan="1" |/bending choose
+| colspan="1" rowspan="1" |Chooses an element. Admins with appropriate permissions can pick elements for other players.
+| colspan="1" rowspan="1" |/bending choose <Element> [Player]
+| colspan="1" rowspan="1" |
+|-
+| colspan="1" rowspan="1" |/bending clear
+| colspan="1" rowspan="1" |Clears a bound ability. If no slot is specified, it'll clear all bound abilities.
+| colspan="1" rowspan="1" |/bending clear [Slot #]
+| colspan="1" rowspan="1" |
+|-
+| colspan="1" rowspan="1" |/bending preset
+| colspan="1" rowspan="1" |This command manages presets, which are saved sets of bound abilities.
+| colspan="1" rowspan="1" |<nowiki>/bending preset <list|create|delete|bind|[Preset]</nowiki>
+| colspan="1" rowspan="1" |
+|-
+| colspan="1" rowspan="1" |/bending toggle
+| colspan="1" rowspan="1" |Toggles a player's bending on/off. Server admins can use this to toggle specific elements or bending for the entire server.
+| colspan="1" rowspan="1" |<nowiki>/bending toggle [All|Element|Player]</nowiki>
+| colspan="1" rowspan="1" |
+|-
+| colspan="1" rowspan="1" |/bending version
+| colspan="1" rowspan="1" |Checks to see which version of ProjectKorra you are running on.
+| colspan="1" rowspan="1" |/bending version
+| colspan="1" rowspan="1" |
+|-
+| colspan="1" rowspan="1" |/bending who
+| colspan="1" rowspan="1" |Views information of players on a server, or a specific player if one is specified.
+| colspan="1" rowspan="1" |<nowiki>/bending who [Page|Player]</nowiki>
+| colspan="1" rowspan="1" |
+|}
+
+== Admins ==
+{| class="article-table ve-ce-branchNode ve-ce-tableNode"
+! colspan="1" rowspan="1" |
+Command
+! colspan="1" rowspan="1" |
+Description
+! colspan="1" rowspan="1" |
+Usage
+! colspan="1" rowspan="1" |
+Permission Node
+|-
+| colspan="1" rowspan="1" |/bending add
+| colspan="1" rowspan="1" |Gives a player the specified element or subelement
+| colspan="1" rowspan="1" |<nowiki>/bending add <Player> <Element | SubElement></nowiki>
+| colspan="1" rowspan="1" |
+|-
+| colspan="1" rowspan="1" |/bending check
+| colspan="1" rowspan="1" |Checks to see if your server is using the latest version of ProjectKorra
+| colspan="1" rowspan="1" |/bending check
+| colspan="1" rowspan="1" |
+|-
+| colspan="1" rowspan="1" |/bending copy
+| colspan="1" rowspan="1" |This will allow a player to copy the binds of another player either for himself, or assign them to another player if one is specified.
+| colspan="1" rowspan="1" |/bending copy <Player> [Player]
+| colspan="1" rowspan="1" |
+|-
+| colspan="1" rowspan="1" |/bending debug
+| colspan="1" rowspan="1" |Outputs information on ProjectKorra and the installed add-ons.
+| colspan="1" rowspan="1" |/bending debug
+| colspan="1" rowspan="1" |
+|-
+| colspan="1" rowspan="1" |/bending import
+| colspan="1" rowspan="1" |Imports data from orion's original MinecraftTLA plugin. '''This should only be done once.'''
+| colspan="1" rowspan="1" |/bending import
+| colspan="1" rowspan="1" |
+|-
+| colspan="1" rowspan="1" |/bending invincible
+| colspan="1" rowspan="1" |Makes the player invincible to all bending damage until they log off or use the command again.
+| colspan="1" rowspan="1" |/bending invincible
+| colspan="1" rowspan="1" |
+|-
+| colspan="1" rowspan="1" |/bending permaremove
+| colspan="1" rowspan="1" |Permanently removes a player's bending. Players will not be able to pick their bending again until this command is run on them again.
+| colspan="1" rowspan="1" |/bending permaremove <Player>
+| colspan="1" rowspan="1" |
+|-
+| colspan="1" rowspan="1" |/bending reload
+| colspan="1" rowspan="1" |Reloads the bending config file.
+| colspan="1" rowspan="1" |/bending reload
+| colspan="1" rowspan="1" |
+|-
+| colspan="1" rowspan="1" |/bending remove
+| colspan="1" rowspan="1" |Removes specified element from player, or all of a player's Bending if no element is specified.
+| colspan="1" rowspan="1" |/bending remove <Player> [Element]
+| colspan="1" rowspan="1" |
+|}
