@@ -5,7 +5,8 @@ The default command that everything is prefaced by is /bending. Aliases are othe
 
 Items enclosed like <this> are items that are required in the command - you must specify something. On the other hand, items enclosed like [this] are ''optional'' - the command will still execute without them, but it can be specified to change the context of the command. ''"/"'' in a command represents ''or''.
 
-If you'd like to take permissions away, for those that default to a rank, you can remove them by negating their permission. Whenever you want to negate a permission, add the permission with a '-' in front of it. For example, if I'm using PermissionsEX and I wanted to remove the ability for players to create presets, I'd do this command: `/pex group (group) add -bending.commands.presets.*.`
+If you'd like to take permissions away, for those that default to a rank, you can remove them by negating their permission. Whenever you want to negate a permission, add the permission with a '-' in front of it. For example, if I'm using PermissionsEX and I wanted to remove the ability for players to create presets, I'd do this command: 
+/pex group (group) add -bending.commands.presets.*.
 
 == Players ==
 This section is devoted to commands that all players have access to by default. If you cannot use any command listed here, it is because your server administrator has disabled it.
