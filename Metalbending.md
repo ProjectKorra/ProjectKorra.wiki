@@ -1,5 +1,5 @@
 ### Description
-Metalbending is a sub element of Earthbending. Its permission is `bending.earth.metalbending`.
+Metalbending is a sub-element of Earthbending. Its permission is `bending.earth.metalbending`.
 
 One can remove/add this sub element by doing `/bending [remove/add] Metal [player]`.
 
