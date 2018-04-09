@@ -1,5 +1,5 @@
 ### Description
-Sandbending is a sub element of EarthBending. Its permission node is `bending.earth.sandbending`.
+Sandbending is a sub-element of Earthbending. Its permission node is `bending.earth.sandbending`.
 
 One can remove/add it by doing `/bending [remove/add] Sand [player]`.
 
