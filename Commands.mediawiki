@@ -22,7 +22,7 @@ Permission Node
 | colspan="1" rowspan="1" |/bending help
 | colspan="1" rowspan="1" |Shows help on a given command.
 | colspan="1" rowspan="1" |/bending help [Command]
-| colspan="1" rowspan="1" |
+| colspan="1" rowspan="1" | bending.command.help (DEFAULT)
 |-
 | colspan="1" rowspan="1" |/bending bind
 | colspan="1" rowspan="1" |Binds an ability so a player can use it. If a slot is not specified, it will bind to whichever item slot the player is currently on.
