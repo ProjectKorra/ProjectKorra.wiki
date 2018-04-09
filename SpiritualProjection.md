@@ -1,6 +1,6 @@
 ### Description
 SpiritualProjection is a sub-element of the element Air. 
-It's permission is `bending.air.SpiritualProjection`. 
+Its permission is `bending.air.SpiritualProjection`. 
 
 One can add/remove this sub-element by doing `/bending [remove/add] SpiritualProjection [player]`. 
 
