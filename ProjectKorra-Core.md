@@ -14,7 +14,7 @@ When installed on a server, the ProjectKorra plugin folder should contain the fo
 * [Water](https://github.com/ProjectKorra/ProjectKorra/wiki/Waterbending)
 * [Chi](https://github.com/ProjectKorra/ProjectKorra/wiki/Chiblocking)
 
-Every element also has its own sub-elements, who's individual pages can be found on each element's individual wiki page. Sub Elements are specialized skills that were exhibited in the show (i.e Bloodbending, Metalbending, etc) and they also have their own abilities. 
+Every element also has its own sub-elements, whose individual pages can be found on each element's individual wiki page. Sub Elements are specialized skills that were exhibited in the show (i.e Bloodbending, Metalbending, etc) and they also have their own abilities. 
 ### Commands
    (COMING SOON)
 ### Configuration
