@@ -101,7 +101,7 @@ bending.command.copy.assign (OP)
 | colspan="1" rowspan="1" |bending.admin.debug (OP)
 |-
 | colspan="1" rowspan="1" |/bending import
-| colspan="1" rowspan="1" |Imports data from orion's original MinecraftTLA plugin. '''This should only be done once.'''
+| colspan="1" rowspan="1" |Imports data from Orion's original MinecraftTLA plugin. '''This should only be done once.'''
 | colspan="1" rowspan="1" |/bending import
 | colspan="1" rowspan="1" |bending.command.import (OP)
 |-
