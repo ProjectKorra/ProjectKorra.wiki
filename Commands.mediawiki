@@ -1,7 +1,7 @@
 This page contains all of the commands and permissions in ProjectKorra (Core). It was last updated for v1.8.6
 
 == Overview ==
-The default command that everything is prefaced by is /bending. Aliases are other words that you can use to convey the same command. Aliases for ''/bending ''are: ''/b, /bend, /tla, /mtla, /korra, /pk, /minecrafttla''. This means that ''/b'' would do the exact same thing as ''/bending''. Each command also has an alias, so ''/b h ''does the exact same thing as ''/bending help'' or ''/bending h''.
+The default command that everything is prefaced by is /bending. Aliases are other words that you can use to convey the same command. Aliases for ''/bending ''are: ''/b, /bend, /tla, /mtla, /korra, /projectkorra, /pk, /minecrafttla''. This means that ''/b'' would do the exact same thing as ''/bending''. Each command also has an alias, so ''/b h ''does the exact same thing as ''/bending help'' or ''/bending h''.
 
 Items enclosed like <this> are items that are required in the command - you must specify something. On the other hand, items enclosed like [this] are ''optional'' - the command will still execute without them, but it can be specified to change the context of the command. "|" in a command represents ''or''.
 
