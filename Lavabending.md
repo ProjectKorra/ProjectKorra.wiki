@@ -1,5 +1,5 @@
 ### Description
-Lavabending is a sub element of Earthbending. Its permission node is `bending.earth.lavabending`.
+Lavabending is a sub-element of Earthbending. Its permission node is `bending.earth.lavabending`.
 
 One can remove/add this sub element by doing `/bending [remove/add] Lava [player]`.
 
