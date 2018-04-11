@@ -10,11 +10,11 @@ This will be a simple tutorial on making a basic ProjectKorra ability called "Sp
 This is very similar to how we create plugins. The only difference is we do not have a class that extends JavaPlugin and we have no plugin.yml. If you know how to do this, skip to the next section.
 First, create a new project called "Splash" in eclipse. Make sure the project JRE is set to JavaSE-1.7. Keeping it as JavaSE-1.8 will cause errors for people on Java 7 (ProjectKorra still supports Java 7 and building it for Java 8 and above means they won't be able to use your move).
  
-[[File:PK_AbilityTut_Eclipse_01.png|400px]]
+[[https://cdn.discordapp.com/attachments/336870549600993281/433459841709637642/PK_AbilityTut_Eclipse_01.png]]
 
 Once you have done that, add the Spigot jar and the ProjectKorra 1.8.0 jar into the classpath so we can use them in our project. If you don't know how to do that, look at this page [http://oopbook.com/java-classpath-2/classpath-in-eclipse/ here]. You will know you have done this successfully when you can expand the "Referenced Libraries" package and you can see both of the jars listed.
  
-[[File:PK_AbilityTut_Eclipse_02.png|400px]]
+[[https://cdn.discordapp.com/attachments/336870549600993281/433459838756978698/PK_AbilityTut_Eclipse_02.png]]
 
 Now create a package within your projects src folder. This should be named something like me.username.project. If my username was <code>JamesBond007</code>, I could name it <code>me.jamesbond007.splash</code>. It is good practice to make sure the package is all lowercase as well, even if your username includes uppercase letters. 
 
