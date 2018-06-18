@@ -2,8 +2,8 @@
 * "ProjectKorra Core":https://github.com/ProjectKorra/ProjectKorra/wiki/ProjectKorra-Core
 ** "API & Documentation":https://github.com/ProjectKorra/ProjectKorra/wiki/API
 ** "Commands":https://github.com/ProjectKorra/ProjectKorra/wiki/Commands
-** "Configuration & Permissions":
-** "Creating a Custom Ability"
+** Configuration & Permissions
+** Creating an Addon Ability
 ** Bending
 *** Elements & SubElements
 **** "Fire":https://github.com/ProjectKorra/ProjectKorra/wiki/Firebending
