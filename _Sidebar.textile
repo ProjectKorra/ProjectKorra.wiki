@@ -1,4 +1,4 @@
-* Home
+* "Home":https://github.com/ProjectKorra/ProjectKorra/wiki
 * "ProjectKorra Core":https://github.com/ProjectKorra/ProjectKorra/wiki/ProjectKorra-Core
 ** "API & Documentation":https://github.com/ProjectKorra/ProjectKorra/wiki/API
 ** "Commands":https://github.com/ProjectKorra/ProjectKorra/wiki/Commands
